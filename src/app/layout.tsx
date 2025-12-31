@@ -15,8 +15,17 @@ const quicksand = Quicksand({
 });
 
 export const metadata: Metadata = {
-  title: "A Special Wish For You",
-  description: "Created with love for a special moment.",
+  title: "Happy New Year 2026 | A Special Wish For You",
+  description: "Sebuah ucapan spesial untuk menyambut tahun baru 2026. Make a wish and let the magic happen.",
+  icons: {
+    icon: '/favicon.ico',
+  },
+  openGraph: {
+    title: "Happy New Year 2026 - Special Wish",
+    description: "Kirim harapan dan impianmu untuk tahun 2026 di sini.",
+    type: "website",
+    locale: "id_ID",
+  },
 };
 
 export default function RootLayout({
